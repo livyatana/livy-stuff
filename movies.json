@@ -1,5 +1,71 @@
 [
   {
+    "id": 27040,
+    "title": "Meshes of the Afternoon",
+    "year": "1943",
+    "poster_path": "/yHjEjRU81RcxKFNU5hhiPYMzlsu.jpg",
+    "overview": "A woman returning home falls asleep and has vivid dreams that may or may not be happening in reality. Through repetitive images and complete mismatching of the objective view of time and space, her dark inner desires play out on-screen.",
+    "vote_average": 7.57,
+    "media_type": "movie",
+    "genre": "Mystery",
+    "runtime": 14
+  },
+  {
+    "id": 80427,
+    "title": "Platform",
+    "year": "2000",
+    "poster_path": "/kFsp0NVmzHskDVoCjbpc9Asy8dV.jpg",
+    "overview": "China’s rapid changes from the late 1970s to the early 1990s, as seen through the lives of four performers in a theater troupe.",
+    "vote_average": 7.1,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 155
+  },
+  {
+    "id": 1189773,
+    "title": "Ikebukuro West Gate Park SP",
+    "year": "2000",
+    "poster_path": "/8bGulRKhDcT5UMGfhSze9IoXvSv.jpg",
+    "overview": "This special takes place three years after the end of the original series. Makoto is homeless as a result of his mom selling out their shop and soon becomes involved in a ‘bone smasher’ case, in which someone puts homeless people to sleep and breaks their bones.",
+    "vote_average": 4,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 94
+  },
+  {
+    "id": 44865,
+    "title": "The Grandmaster",
+    "year": "2013",
+    "poster_path": "/ydBVVIscL6TsX5hYztA5YpBCwJ3.jpg",
+    "overview": "The fall of China's last dynasty, a time of chaos, division and war, is the golden age of Chinese martial arts. Legendary kung fu master Ip Man, who will eventually train Bruce Lee, finds his peaceful life interrupted by vengeance.",
+    "vote_average": 6.622,
+    "media_type": "movie",
+    "genre": "Action",
+    "runtime": 130
+  },
+  {
+    "id": 11471,
+    "title": "A Better Tomorrow",
+    "year": "1986",
+    "poster_path": "/uxZIWxOm2yonHyjLARzW37aEZjF.jpg",
+    "overview": "A reforming ex-gangster tries to reconcile with his estranged policeman brother, but the ties to his former gang are difficult to break.",
+    "vote_average": 7.359,
+    "media_type": "movie",
+    "genre": "Action",
+    "runtime": 95
+  },
+  {
+    "id": 10451,
+    "title": "Eat Drink Man Woman",
+    "year": "1994",
+    "poster_path": "/olhIWtIBFg6VWK59DEd4lAvgVgz.jpg",
+    "overview": "Retired and widowed Chinese master chef Chu lives in modern day Taipei, with his three attractive daughters, all of whom are unattached. Soon, each daughter encounters a new man in their lives. When these new relationships blossom, stereotypes are broken and the living situation within the family changes.",
+    "vote_average": 7.625,
+    "media_type": "movie",
+    "genre": "Comedy",
+    "runtime": 123
+  },
+  {
     "id": 1256221,
     "title": "Samuel: Hollywood vs Hollywood",
     "year": "2024",
@@ -319,7 +385,7 @@
     "year": "2017",
     "poster_path": "/nuyeyn2ZY5UOvklQinHsQnhs1QN.jpg",
     "overview": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
-    "vote_average": 8.239,
+    "vote_average": 8.244,
     "media_type": "tv",
     "genre": "Comedy"
   },
@@ -10709,17 +10775,6 @@
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 165
-  },
-  {
-    "id": 146,
-    "title": "Crouching Tiger, Hidden Dragon",
-    "year": "2000",
-    "poster_path": "/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg",
-    "overview": "Two warriors in pursuit of a stolen sword and a notorious fugitive are led to an impetuous, physically-skilled, teenage nobleman's daughter, who is at a crossroads in her life.",
-    "vote_average": 7.438,
-    "media_type": "movie",
-    "genre": "Romance",
-    "runtime": 120
   },
   {
     "id": 838240,
