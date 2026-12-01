@@ -1,25 +1,36 @@
 [
   {
-    "id": 27040,
-    "title": "Meshes of the Afternoon",
-    "year": "1943",
-    "poster_path": "/yHjEjRU81RcxKFNU5hhiPYMzlsu.jpg",
-    "overview": "A woman returning home falls asleep and has vivid dreams that may or may not be happening in reality. Through repetitive images and complete mismatching of the objective view of time and space, her dark inner desires play out on-screen.",
-    "vote_average": 7.57,
+    "id": 27337,
+    "title": "Linda Linda Linda",
+    "year": "2005",
+    "poster_path": "/wX3xwuJ9uhCamndfGUePDkpAggZ.jpg",
+    "overview": "Only three days before the school festival, a newly formed high school band rushes to put together a set for their big show — including a hit single by '80s by the Japanese punk rock band The Blue Hearts.",
+    "vote_average": 7.6,
     "media_type": "movie",
-    "genre": "Mystery",
-    "runtime": 14
+    "genre": "Comedy",
+    "runtime": 115
   },
   {
-    "id": 80427,
-    "title": "Platform",
-    "year": "2000",
-    "poster_path": "/kFsp0NVmzHskDVoCjbpc9Asy8dV.jpg",
-    "overview": "China’s rapid changes from the late 1970s to the early 1990s, as seen through the lives of four performers in a theater troupe.",
-    "vote_average": 7.1,
+    "id": 58,
+    "title": "Pirates of the Caribbean: Dead Man's Chest",
+    "year": "2006",
+    "poster_path": "/uXEqmloGyP7UXAiphJUu2v2pcuE.jpg",
+    "overview": "Captain Jack Sparrow’s got a blood debt to pay: he owes his soul to the legendary Davy Jones, ghastly Ruler of the Ocean Depths. To escape eternal servitude aboard the Flying Dutchman, ever-crafty Jack must track down the still-beating heart of Jones. But he won’t do it alone: Will Turner and Elizabeth Swann are drawn back into another one of his perilous quests—assuming they can evade execution for aiding a pirate.",
+    "vote_average": 7.394,
     "media_type": "movie",
-    "genre": "Drama",
-    "runtime": 155
+    "genre": "Adventure",
+    "runtime": 151
+  },
+  {
+    "id": 2668,
+    "title": "Sleepy Hollow",
+    "year": "1999",
+    "poster_path": "/1GuK965FLJxqUw9fd1pmvjbFAlv.jpg",
+    "overview": "Skeptical young detective Ichabod Crane gets transferred to the hamlet of Sleepy Hollow, New York, where he is tasked with investigating the decapitations of three people – murders the townsfolk attribute to a legendary specter, The Headless Horseman.",
+    "vote_average": 7.205,
+    "media_type": "movie",
+    "genre": "Fantasy",
+    "runtime": 105
   },
   {
     "id": 1189773,
@@ -31,39 +42,6 @@
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 94
-  },
-  {
-    "id": 44865,
-    "title": "The Grandmaster",
-    "year": "2013",
-    "poster_path": "/ydBVVIscL6TsX5hYztA5YpBCwJ3.jpg",
-    "overview": "The fall of China's last dynasty, a time of chaos, division and war, is the golden age of Chinese martial arts. Legendary kung fu master Ip Man, who will eventually train Bruce Lee, finds his peaceful life interrupted by vengeance.",
-    "vote_average": 6.622,
-    "media_type": "movie",
-    "genre": "Action",
-    "runtime": 130
-  },
-  {
-    "id": 11471,
-    "title": "A Better Tomorrow",
-    "year": "1986",
-    "poster_path": "/uxZIWxOm2yonHyjLARzW37aEZjF.jpg",
-    "overview": "A reforming ex-gangster tries to reconcile with his estranged policeman brother, but the ties to his former gang are difficult to break.",
-    "vote_average": 7.359,
-    "media_type": "movie",
-    "genre": "Action",
-    "runtime": 95
-  },
-  {
-    "id": 10451,
-    "title": "Eat Drink Man Woman",
-    "year": "1994",
-    "poster_path": "/olhIWtIBFg6VWK59DEd4lAvgVgz.jpg",
-    "overview": "Retired and widowed Chinese master chef Chu lives in modern day Taipei, with his three attractive daughters, all of whom are unattached. Soon, each daughter encounters a new man in their lives. When these new relationships blossom, stereotypes are broken and the living situation within the family changes.",
-    "vote_average": 7.625,
-    "media_type": "movie",
-    "genre": "Comedy",
-    "runtime": 123
   },
   {
     "id": 1256221,
@@ -156,7 +134,7 @@
     "year": "1994",
     "poster_path": "/fdIet3NSa27gobMbaUml66oCQNT.jpg",
     "overview": "Polish immigrant Karol Karol finds himself out of a marriage, a job and a country when his French wife, Dominique, divorces him after six months due to his impotence. Forced to leave France after losing the business they jointly owned, Karol enlists fellow Polish expatriate Mikołaj to smuggle him back to their homeland.",
-    "vote_average": 7.427,
+    "vote_average": 7.426,
     "media_type": "movie",
     "genre": "Comedy",
     "runtime": 92
@@ -330,7 +308,7 @@
     "year": "1994",
     "poster_path": "/JHmsBiX1tjCKqAul1lzC20WcAW.jpg",
     "overview": "Part-time model Valentine unexpectedly befriends a retired judge after she runs over his dog. At first, the grumpy man shows no concern about the dog, and Valentine decides to keep it. But the two form a bond when she returns to his house and catches him listening to his neighbors’ phone calls.",
-    "vote_average": 7.88,
+    "vote_average": 7.881,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 100
@@ -341,7 +319,7 @@
     "year": "1993",
     "poster_path": "/33wsWxzsNstI8N7dvuwzFmj1qBd.jpg",
     "overview": "The wife of a famous composer survives a car accident that kills her husband and daughter. Now alone, she shakes off her old identity and explores her newfound freedom but finds that she is unbreakably bound to other humans, including her husband’s mistress, whose existence she never suspected.",
-    "vote_average": 7.61,
+    "vote_average": 7.609,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 98
@@ -363,7 +341,7 @@
     "year": "2025",
     "poster_path": "/iV9LM8aUb83BjCCx2RUnKE5sSQg.jpg",
     "overview": "When young priest Jud Duplenticy is sent to assist charismatic firebrand Monsignor Jefferson Wicks, it’s clear that all is not well in the pews. After a sudden and seemingly impossible murder rocks the town, the lack of an obvious suspect prompts local police chief Geraldine Scott to join forces with renowned detective Benoit Blanc to unravel a mystery that defies all logic.",
-    "vote_average": 7.214,
+    "vote_average": 7.213,
     "media_type": "movie",
     "genre": "Thriller",
     "runtime": 145
@@ -374,7 +352,7 @@
     "year": "1965",
     "poster_path": "/1mNJ4PFyECg2j09upmzcspZypFd.jpg",
     "overview": "Though married to the good-natured, beautiful Thérèse, young husband and father François finds himself falling unquestioningly into an affair with an attractive postal worker.",
-    "vote_average": 7.452,
+    "vote_average": 7.448,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 80
@@ -409,6 +387,61 @@
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 202
+  },
+  {
+    "id": 27040,
+    "title": "Meshes of the Afternoon",
+    "year": "1943",
+    "poster_path": "/yHjEjRU81RcxKFNU5hhiPYMzlsu.jpg",
+    "overview": "A woman returning home falls asleep and has vivid dreams that may or may not be happening in reality. Through repetitive images and complete mismatching of the objective view of time and space, her dark inner desires play out on-screen.",
+    "vote_average": 7.57,
+    "media_type": "movie",
+    "genre": "Mystery",
+    "runtime": 14
+  },
+  {
+    "id": 80427,
+    "title": "Platform",
+    "year": "2000",
+    "poster_path": "/kFsp0NVmzHskDVoCjbpc9Asy8dV.jpg",
+    "overview": "China’s rapid changes from the late 1970s to the early 1990s, as seen through the lives of four performers in a theater troupe.",
+    "vote_average": 7.1,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 155
+  },
+  {
+    "id": 44865,
+    "title": "The Grandmaster",
+    "year": "2013",
+    "poster_path": "/ydBVVIscL6TsX5hYztA5YpBCwJ3.jpg",
+    "overview": "The fall of China's last dynasty, a time of chaos, division and war, is the golden age of Chinese martial arts. Legendary kung fu master Ip Man, who will eventually train Bruce Lee, finds his peaceful life interrupted by vengeance.",
+    "vote_average": 6.622,
+    "media_type": "movie",
+    "genre": "Action",
+    "runtime": 130
+  },
+  {
+    "id": 11471,
+    "title": "A Better Tomorrow",
+    "year": "1986",
+    "poster_path": "/uxZIWxOm2yonHyjLARzW37aEZjF.jpg",
+    "overview": "A reforming ex-gangster tries to reconcile with his estranged policeman brother, but the ties to his former gang are difficult to break.",
+    "vote_average": 7.359,
+    "media_type": "movie",
+    "genre": "Action",
+    "runtime": 95
+  },
+  {
+    "id": 10451,
+    "title": "Eat Drink Man Woman",
+    "year": "1994",
+    "poster_path": "/olhIWtIBFg6VWK59DEd4lAvgVgz.jpg",
+    "overview": "Retired and widowed Chinese master chef Chu lives in modern day Taipei, with his three attractive daughters, all of whom are unattached. Soon, each daughter encounters a new man in their lives. When these new relationships blossom, stereotypes are broken and the living situation within the family changes.",
+    "vote_average": 7.625,
+    "media_type": "movie",
+    "genre": "Comedy",
+    "runtime": 123
   },
   {
     "id": 133919,
@@ -11853,17 +11886,6 @@
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 91
-  },
-  {
-    "id": 118,
-    "title": "Charlie and the Chocolate Factory",
-    "year": "2005",
-    "poster_path": "/iKP6wg3c6COUe8gYutoGG7qcPnO.jpg",
-    "overview": "A young boy wins a tour through the most magnificent chocolate factory in the world, led by the world's most unusual candy maker.",
-    "vote_average": 7.037,
-    "media_type": "movie",
-    "genre": "Adventure",
-    "runtime": 115
   },
   {
     "id": 15383,
