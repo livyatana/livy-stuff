@@ -1,38 +1,5 @@
 [
   {
-    "id": 27337,
-    "title": "Linda Linda Linda",
-    "year": "2005",
-    "poster_path": "/wX3xwuJ9uhCamndfGUePDkpAggZ.jpg",
-    "overview": "Only three days before the school festival, a newly formed high school band rushes to put together a set for their big show — including a hit single by '80s by the Japanese punk rock band The Blue Hearts.",
-    "vote_average": 7.6,
-    "media_type": "movie",
-    "genre": "Comedy",
-    "runtime": 115
-  },
-  {
-    "id": 58,
-    "title": "Pirates of the Caribbean: Dead Man's Chest",
-    "year": "2006",
-    "poster_path": "/uXEqmloGyP7UXAiphJUu2v2pcuE.jpg",
-    "overview": "Captain Jack Sparrow’s got a blood debt to pay: he owes his soul to the legendary Davy Jones, ghastly Ruler of the Ocean Depths. To escape eternal servitude aboard the Flying Dutchman, ever-crafty Jack must track down the still-beating heart of Jones. But he won’t do it alone: Will Turner and Elizabeth Swann are drawn back into another one of his perilous quests—assuming they can evade execution for aiding a pirate.",
-    "vote_average": 7.394,
-    "media_type": "movie",
-    "genre": "Adventure",
-    "runtime": 151
-  },
-  {
-    "id": 2668,
-    "title": "Sleepy Hollow",
-    "year": "1999",
-    "poster_path": "/1GuK965FLJxqUw9fd1pmvjbFAlv.jpg",
-    "overview": "Skeptical young detective Ichabod Crane gets transferred to the hamlet of Sleepy Hollow, New York, where he is tasked with investigating the decapitations of three people – murders the townsfolk attribute to a legendary specter, The Headless Horseman.",
-    "vote_average": 7.205,
-    "media_type": "movie",
-    "genre": "Fantasy",
-    "runtime": 105
-  },
-  {
     "id": 1189773,
     "title": "Ikebukuro West Gate Park SP",
     "year": "2000",
@@ -101,7 +68,7 @@
     "year": "2020",
     "poster_path": "/gKxPyeItCrOscP8On4y5sG3WY9A.jpg",
     "overview": "A fascinating character. Exquisite sets. A wig for every era. The stars, creators and crew reveal how the hit series about a chess prodigy came to life.",
-    "vote_average": 7.9,
+    "vote_average": 7.875,
     "media_type": "movie",
     "genre": "Documentary",
     "runtime": 14
@@ -134,7 +101,7 @@
     "year": "1994",
     "poster_path": "/fdIet3NSa27gobMbaUml66oCQNT.jpg",
     "overview": "Polish immigrant Karol Karol finds himself out of a marriage, a job and a country when his French wife, Dominique, divorces him after six months due to his impotence. Forced to leave France after losing the business they jointly owned, Karol enlists fellow Polish expatriate Mikołaj to smuggle him back to their homeland.",
-    "vote_average": 7.426,
+    "vote_average": 7.425,
     "media_type": "movie",
     "genre": "Comedy",
     "runtime": 92
@@ -167,7 +134,7 @@
     "year": "2010",
     "poster_path": "/3lSRaSjDp2nkXMQkzzjpRi3035O.jpg",
     "overview": "14-year-old Arrietty and the rest of the Clock family live in peaceful anonymity as they make their own home from items \"borrowed\" from the house's human inhabitants. However, life changes for the Clocks when a human boy discovers Arrietty.",
-    "vote_average": 7.687,
+    "vote_average": 7.688,
     "media_type": "movie",
     "genre": "Fantasy",
     "runtime": 95
@@ -189,7 +156,7 @@
     "year": "2005",
     "poster_path": "/ydEKy39NhjgVHF4hEcEEVo7FqXC.jpg",
     "overview": "Mushi are beings in touch with the essence of life, far more basic and pure than normal living things. Most humans are incapable of perceiving Mushi and are oblivious to their existence, but there are a few who possess the ability to see and interact with Mushi. One such person is Ginko who travels from place to place to research Mushi and aid people suffering from problems caused by them.",
-    "vote_average": 6,
+    "vote_average": 6.022,
     "media_type": "movie",
     "genre": "Fantasy",
     "runtime": 131
@@ -242,7 +209,7 @@
     "year": "1993",
     "poster_path": "/8t9ojZ7fyn5iTqKCVjGvJ6nMacN.jpg",
     "overview": "Based on the true life experiences of poet Jimmy Santiago Baca, the film focuses on half-brothers Paco and Cruz, and their bi-racial cousin Miklo. It opens in 1972, as the three are members of an East L.A. gang known as the \"Vatos Locos\", and the story focuses on how a violent crime and the influence of narcotics alter their lives. Miklo is incarcerated and sent to San Quentin, where he makes a \"home\" for himself. Cruz becomes an exceptional artist, but a heroin addiction overcomes him with tragic results. Paco becomes a cop and an enemy to his \"carnal\", Miklo.",
-    "vote_average": 8.237,
+    "vote_average": 8.2,
     "media_type": "movie",
     "genre": "Crime",
     "runtime": 190
@@ -308,7 +275,7 @@
     "year": "1994",
     "poster_path": "/JHmsBiX1tjCKqAul1lzC20WcAW.jpg",
     "overview": "Part-time model Valentine unexpectedly befriends a retired judge after she runs over his dog. At first, the grumpy man shows no concern about the dog, and Valentine decides to keep it. But the two form a bond when she returns to his house and catches him listening to his neighbors’ phone calls.",
-    "vote_average": 7.881,
+    "vote_average": 7.879,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 100
@@ -319,7 +286,7 @@
     "year": "1993",
     "poster_path": "/33wsWxzsNstI8N7dvuwzFmj1qBd.jpg",
     "overview": "The wife of a famous composer survives a car accident that kills her husband and daughter. Now alone, she shakes off her old identity and explores her newfound freedom but finds that she is unbreakably bound to other humans, including her husband’s mistress, whose existence she never suspected.",
-    "vote_average": 7.609,
+    "vote_average": 7.608,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 98
@@ -339,9 +306,9 @@
     "id": 812583,
     "title": "Wake Up Dead Man: A Knives Out Mystery",
     "year": "2025",
-    "poster_path": "/iV9LM8aUb83BjCCx2RUnKE5sSQg.jpg",
+    "poster_path": "/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg",
     "overview": "When young priest Jud Duplenticy is sent to assist charismatic firebrand Monsignor Jefferson Wicks, it’s clear that all is not well in the pews. After a sudden and seemingly impossible murder rocks the town, the lack of an obvious suspect prompts local police chief Geraldine Scott to join forces with renowned detective Benoit Blanc to unravel a mystery that defies all logic.",
-    "vote_average": 7.213,
+    "vote_average": 7.2,
     "media_type": "movie",
     "genre": "Thriller",
     "runtime": 145
@@ -363,7 +330,7 @@
     "year": "2017",
     "poster_path": "/nuyeyn2ZY5UOvklQinHsQnhs1QN.jpg",
     "overview": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
-    "vote_average": 8.244,
+    "vote_average": 8.246,
     "media_type": "tv",
     "genre": "Comedy"
   },
@@ -373,7 +340,7 @@
     "year": "2017",
     "poster_path": "/yN14QZxPZIlIGKj444FzGhmCiZz.jpg",
     "overview": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
-    "vote_average": 8.2,
+    "vote_average": 8.4,
     "media_type": "tv",
     "genre": "Drama"
   },
@@ -387,6 +354,39 @@
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 202
+  },
+  {
+    "id": 27337,
+    "title": "Linda Linda Linda",
+    "year": "2005",
+    "poster_path": "/wX3xwuJ9uhCamndfGUePDkpAggZ.jpg",
+    "overview": "Only three days before the school festival, a newly formed high school band rushes to put together a set for their big show — including a hit single by '80s by the Japanese punk rock band The Blue Hearts.",
+    "vote_average": 7.6,
+    "media_type": "movie",
+    "genre": "Comedy",
+    "runtime": 115
+  },
+  {
+    "id": 58,
+    "title": "Pirates of the Caribbean: Dead Man's Chest",
+    "year": "2006",
+    "poster_path": "/uXEqmloGyP7UXAiphJUu2v2pcuE.jpg",
+    "overview": "Captain Jack Sparrow’s got a blood debt to pay: he owes his soul to the legendary Davy Jones, ghastly Ruler of the Ocean Depths. To escape eternal servitude aboard the Flying Dutchman, ever-crafty Jack must track down the still-beating heart of Jones. But he won’t do it alone: Will Turner and Elizabeth Swann are drawn back into another one of his perilous quests—assuming they can evade execution for aiding a pirate.",
+    "vote_average": 7.394,
+    "media_type": "movie",
+    "genre": "Adventure",
+    "runtime": 151
+  },
+  {
+    "id": 2668,
+    "title": "Sleepy Hollow",
+    "year": "1999",
+    "poster_path": "/1GuK965FLJxqUw9fd1pmvjbFAlv.jpg",
+    "overview": "Skeptical young detective Ichabod Crane gets transferred to the hamlet of Sleepy Hollow, New York, where he is tasked with investigating the decapitations of three people – murders the townsfolk attribute to a legendary specter, The Headless Horseman.",
+    "vote_average": 7.205,
+    "media_type": "movie",
+    "genre": "Fantasy",
+    "runtime": 105
   },
   {
     "id": 27040,
