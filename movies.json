@@ -1,58 +1,46 @@
 [
   {
-    "id": 11190,
-    "title": "The Return",
-    "year": "2003",
-    "poster_path": "/7V8iHBs34cPYw7ohpLqliF9x8Gv.jpg",
-    "overview": "Two young brothers in contemporary Russia are reunited with a father they know only from an old photograph after his sudden return from a long absence. With their mother’s reluctant consent, they set out on a remote trip that quickly becomes an uneasy test of authority, trust, and masculinity. As the journey moves deeper into the wilderness, the fragile bonds between father and sons are pushed to their limits.",
-    "vote_average": 7.283,
+    "id": 15080,
+    "title": "Only Yesterday",
+    "year": "1991",
+    "poster_path": "/tOSnFE9e82iH3ZAzSTtuOkBsabJ.jpg",
+    "overview": "In lyrical switches between the present and the past, Taeko contemplates the arc of her life, and wonders if she has been true to the dreams of her childhood self.",
+    "vote_average": 7.397,
     "media_type": "movie",
-    "genre": "Drama",
-    "runtime": 111
-  },
-  {
-    "id": 11659,
-    "title": "The Best of Youth",
-    "year": "2003",
-    "poster_path": "/ltmcFRvTeAgBgMLUGa15KzDSQqs.jpg",
-    "overview": "After a fateful encounter in the summer of 1966, the lifepaths of two brothers from a middle-class Roman family diverge, intersecting with some of the most significant events of postwar Italian history in the following decades.",
-    "vote_average": 8,
-    "media_type": "movie",
-    "genre": "Drama",
-    "runtime": 367
-  },
-  {
-    "id": 11344,
-    "title": "A Bittersweet Life",
-    "year": "2005",
-    "poster_path": "/iqUGAIQqHMMscatykpR6hVBxezA.jpg",
-    "overview": "Kim Sun-woo is an enforcer and manager for a hotel owned by a cold, calculative crime boss, Kang who assigns Sun-woo to a simple errand while he is away on a business trip; to shadow his young mistress, Hee-soo, for fear that she may be cheating on him with a younger man with the mandate that he must kill them both if he discovers their affair.",
-    "vote_average": 7.426,
-    "media_type": "movie",
-    "genre": "Action",
+    "genre": "Animation",
     "runtime": 119
   },
   {
-    "id": 15067,
-    "title": "The Good, the Bad, the Weird",
-    "year": "2008",
-    "poster_path": "/lbPZ0aNoF0cHisg6DubFO2eS8so.jpg",
-    "overview": "The story of three Korean outlaws in 1930s Manchuria and their dealings with the Japanese army and Chinese and Russian bandits. The Good (a bounty hunter), the Bad (a hitman), and the Weird (a thief) battle the army and the bandits in a race to use a treasure map to uncover the riches of legend.",
-    "vote_average": 7.151,
-    "media_type": "movie",
-    "genre": "Action",
-    "runtime": 130
+    "id": 60811,
+    "title": "Ping Pong the Animation",
+    "year": "2014",
+    "poster_path": "/frgVn3ww547TVQH8vS2bWKZnEBu.jpg",
+    "overview": "Makoto 'Smile' Tsukimoto and his friend Yutaka 'Peco' Hoshino have been playing table tennis together since they were kids, but as they enter high school, they find that the game, and how they see it, has changed. Peco, brimming with confidence and energy, wants to be the best in the world, but the reserved Smile has little fighting spirit and doesn't want to sacrifice others' happiness just to win, despite his innate talent. As the two grow, and experience the ups and downs of the sport – and life – they try to figure out exactly who they really are and what drives them to play.",
+    "vote_average": 8.224,
+    "media_type": "tv",
+    "genre": "Animation"
   },
   {
-    "id": 21531,
-    "title": "Barking Dogs Never Bite",
-    "year": "2000",
-    "poster_path": "/msLr6T2RhqZNZtdCZScAA8nOWbU.jpg",
-    "overview": "An idle part-time college lecturer is annoyed by the yapping sound of a nearby dog. He decides to take drastic action.",
-    "vote_average": 6.766,
+    "id": 1786,
+    "title": "Au Revoir les Enfants",
+    "year": "1987",
+    "poster_path": "/lXP90Vx7OcviBfbbokcaG6zVnPG.jpg",
+    "overview": "Au revoir les enfants tells a heartbreaking story of friendship and devastating loss concerning two boys living in Nazi-occupied France. At a provincial Catholic boarding school, the precocious youths enjoy true camaraderie—until a secret is revealed. Based on events from writer-director Malle’s own childhood, the film is a subtle, precisely observed tale of courage, cowardice, and tragic awakening.",
+    "vote_average": 7.534,
     "media_type": "movie",
-    "genre": "Comedy",
-    "runtime": 110
+    "genre": "Drama",
+    "runtime": 105
+  },
+  {
+    "id": 44179,
+    "title": "Demon City Shinjuku",
+    "year": "1988",
+    "poster_path": "/9O6Mewk4JmM7pLvsHt9Eyq92fWq.jpg",
+    "overview": "Ten Years ago, Genichiro Izayoi died trying to stop the sorcerer Rebi Ra, and as a result Shinjuku became a playground for demons. And now, the day approaches when Rebi Ra will complete his decade-long ritual to plunge the rest of the world into chaos! As Genichiro's son, it falls to Kyoya to venture into the heart of Shinjuku and put an end to the sorcerer his father couldn't beat. Can Kyoya exceed his father's legacy, or will the demons of Shinjuku create Hell on Earth?",
+    "vote_average": 5.983,
+    "media_type": "movie",
+    "genre": "Action",
+    "runtime": 80
   },
   {
     "id": 1189773,
@@ -90,7 +78,7 @@
     "year": "1998",
     "poster_path": "/7JYK0FBs2nX6ikqeT6rDzEZRM.jpg",
     "overview": "In a quicksand surrounded town called Makka, rumors spread of a legendary robber named Gasback is after the town. To protect it, Mayor Kepler has hired bounty hunters. These hunters have been following Gasback from town to town in hopes of getting the bounty. Vash the Stampede is in town, along with Meryl and Milly, along with the female bounty hunter Amelia and Nicholas D. Wolfwood.",
-    "vote_average": 7.479,
+    "vote_average": 7.5,
     "media_type": "movie",
     "genre": "Action",
     "runtime": 91
@@ -156,7 +144,7 @@
     "year": "1994",
     "poster_path": "/fdIet3NSa27gobMbaUml66oCQNT.jpg",
     "overview": "Polish immigrant Karol Karol finds himself out of a marriage, a job and a country when his French wife, Dominique, divorces him after six months due to his impotence. Forced to leave France after losing the business they jointly owned, Karol enlists fellow Polish expatriate Mikołaj to smuggle him back to their homeland.",
-    "vote_average": 7.426,
+    "vote_average": 7.427,
     "media_type": "movie",
     "genre": "Comedy",
     "runtime": 92
@@ -264,7 +252,7 @@
     "year": "1993",
     "poster_path": "/8t9ojZ7fyn5iTqKCVjGvJ6nMacN.jpg",
     "overview": "Based on the true life experiences of poet Jimmy Santiago Baca, the film focuses on half-brothers Paco and Cruz, and their bi-racial cousin Miklo. It opens in 1972, as the three are members of an East L.A. gang known as the \"Vatos Locos\", and the story focuses on how a violent crime and the influence of narcotics alter their lives. Miklo is incarcerated and sent to San Quentin, where he makes a \"home\" for himself. Cruz becomes an exceptional artist, but a heroin addiction overcomes him with tragic results. Paco becomes a cop and an enemy to his \"carnal\", Miklo.",
-    "vote_average": 8.237,
+    "vote_average": 8.2,
     "media_type": "movie",
     "genre": "Crime",
     "runtime": 190
@@ -286,7 +274,7 @@
     "year": "2022",
     "poster_path": "/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg",
     "overview": "World-famous detective Benoit Blanc heads to Greece to peel back the layers of a mystery surrounding a tech billionaire and his eclectic crew of friends.",
-    "vote_average": 7.015,
+    "vote_average": 7.016,
     "media_type": "movie",
     "genre": "Comedy",
     "runtime": 140
@@ -330,7 +318,7 @@
     "year": "1994",
     "poster_path": "/JHmsBiX1tjCKqAul1lzC20WcAW.jpg",
     "overview": "Part-time model Valentine unexpectedly befriends a retired judge after she runs over his dog. At first, the grumpy man shows no concern about the dog, and Valentine decides to keep it. But the two form a bond when she returns to his house and catches him listening to his neighbors’ phone calls.",
-    "vote_average": 7.878,
+    "vote_average": 7.88,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 100
@@ -341,7 +329,7 @@
     "year": "1993",
     "poster_path": "/33wsWxzsNstI8N7dvuwzFmj1qBd.jpg",
     "overview": "The wife of a famous composer survives a car accident that kills her husband and daughter. Now alone, she shakes off her old identity and explores her newfound freedom but finds that she is unbreakably bound to other humans, including her husband’s mistress, whose existence she never suspected.",
-    "vote_average": 7.61,
+    "vote_average": 7.611,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 98
@@ -363,7 +351,7 @@
     "year": "2025",
     "poster_path": "/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg",
     "overview": "When young priest Jud Duplenticy is sent to assist charismatic firebrand Monsignor Jefferson Wicks, it’s clear that all is not well in the pews. After a sudden and seemingly impossible murder rocks the town, the lack of an obvious suspect prompts local police chief Geraldine Scott to join forces with renowned detective Benoit Blanc to unravel a mystery that defies all logic.",
-    "vote_average": 7.2,
+    "vote_average": 7.212,
     "media_type": "movie",
     "genre": "Thriller",
     "runtime": 145
@@ -385,7 +373,7 @@
     "year": "2017",
     "poster_path": "/nuyeyn2ZY5UOvklQinHsQnhs1QN.jpg",
     "overview": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
-    "vote_average": 8.249,
+    "vote_average": 8.3,
     "media_type": "tv",
     "genre": "Comedy"
   },
@@ -405,10 +393,65 @@
     "year": "1975",
     "poster_path": "/fqfSu8Y1YSVFkoCJyiTXI6woYma.jpg",
     "overview": "A lonely young widow lives with her son following an immutable order: while the boy is in school, she cares for their apartment, does chores, and receives clients in the afternoon.",
-    "vote_average": 7.366,
+    "vote_average": 7.4,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 202
+  },
+  {
+    "id": 11190,
+    "title": "The Return",
+    "year": "2003",
+    "poster_path": "/7V8iHBs34cPYw7ohpLqliF9x8Gv.jpg",
+    "overview": "Two young brothers in contemporary Russia are reunited with a father they know only from an old photograph after his sudden return from a long absence. With their mother’s reluctant consent, they set out on a remote trip that quickly becomes an uneasy test of authority, trust, and masculinity. As the journey moves deeper into the wilderness, the fragile bonds between father and sons are pushed to their limits.",
+    "vote_average": 7.283,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 111
+  },
+  {
+    "id": 11659,
+    "title": "The Best of Youth",
+    "year": "2003",
+    "poster_path": "/ltmcFRvTeAgBgMLUGa15KzDSQqs.jpg",
+    "overview": "After a fateful encounter in the summer of 1966, the lifepaths of two brothers from a middle-class Roman family diverge, intersecting with some of the most significant events of postwar Italian history in the following decades.",
+    "vote_average": 8,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 367
+  },
+  {
+    "id": 11344,
+    "title": "A Bittersweet Life",
+    "year": "2005",
+    "poster_path": "/iqUGAIQqHMMscatykpR6hVBxezA.jpg",
+    "overview": "Kim Sun-woo is an enforcer and manager for a hotel owned by a cold, calculative crime boss, Kang who assigns Sun-woo to a simple errand while he is away on a business trip; to shadow his young mistress, Hee-soo, for fear that she may be cheating on him with a younger man with the mandate that he must kill them both if he discovers their affair.",
+    "vote_average": 7.426,
+    "media_type": "movie",
+    "genre": "Action",
+    "runtime": 119
+  },
+  {
+    "id": 15067,
+    "title": "The Good, the Bad, the Weird",
+    "year": "2008",
+    "poster_path": "/lbPZ0aNoF0cHisg6DubFO2eS8so.jpg",
+    "overview": "The story of three Korean outlaws in 1930s Manchuria and their dealings with the Japanese army and Chinese and Russian bandits. The Good (a bounty hunter), the Bad (a hitman), and the Weird (a thief) battle the army and the bandits in a race to use a treasure map to uncover the riches of legend.",
+    "vote_average": 7.151,
+    "media_type": "movie",
+    "genre": "Action",
+    "runtime": 130
+  },
+  {
+    "id": 21531,
+    "title": "Barking Dogs Never Bite",
+    "year": "2000",
+    "poster_path": "/msLr6T2RhqZNZtdCZScAA8nOWbU.jpg",
+    "overview": "An idle part-time college lecturer is annoyed by the yapping sound of a nearby dog. He decides to take drastic action.",
+    "vote_average": 6.766,
+    "media_type": "movie",
+    "genre": "Comedy",
+    "runtime": 110
   },
   {
     "id": 435129,
@@ -11809,17 +11852,6 @@
     "media_type": "movie",
     "genre": "Crime",
     "runtime": 124
-  },
-  {
-    "id": 21453,
-    "title": "Wicked City",
-    "year": "1987",
-    "poster_path": "/aFtLwGv6pcqO72M1v5iQYZOCkZ5.jpg",
-    "overview": "A peace treaty between the Earth and the Black World, a parallel universe of demons, is coming to an end. Two cops, Taki, a human male, and Maki, a female demon, are assigned to protect a diplomat who will help secure another treaty. A radical group of demons from the Black World are out to assassinate the diplomat and prevent the treaty; only the bond that forms between the two cops can save the Earth from destruction.",
-    "vote_average": 6.703,
-    "media_type": "movie",
-    "genre": "Animation",
-    "runtime": 82
   },
   {
     "id": 795811,
