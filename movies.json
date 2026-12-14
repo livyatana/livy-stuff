@@ -1,36 +1,25 @@
 [
   {
-    "id": 74879,
-    "title": "Once Upon a Time in Anatolia",
-    "year": "2011",
-    "poster_path": "/o08n2xyXGTkzKy122TTNat57SHb.jpg",
-    "overview": "A group of men set out in search of a dead body in the Anatolian steppes",
-    "vote_average": 7.479,
+    "id": 1476614,
+    "title": "All of a Sudden",
+    "year": "2026",
+    "poster_path": "/7gap2MLgtb7XvfMkwlV1VHPARIs.jpg",
+    "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+    "vote_average": 7.808,
     "media_type": "movie",
     "genre": "Drama",
-    "runtime": 163
+    "runtime": 197
   },
   {
-    "id": 2786,
-    "title": "Pierrot le Fou",
-    "year": "1965",
-    "poster_path": "/i124H6iQB4CawrgFW9aZaZs7OBO.jpg",
-    "overview": "Pierrot escapes his boring society and travels from Paris to the Mediterranean Sea with Marianne, a girl chased by hit-men from Algeria. They lead an unorthodox life, always on the run.",
-    "vote_average": 7.291,
+    "id": 13168,
+    "title": "Smiley Face",
+    "year": "2007",
+    "poster_path": "/wAhqAPZdBE4uGFpMBJRwY8RqthV.jpg",
+    "overview": "Jane, a struggling but perpetually stoned actress, has a busy day ahead. She has several important tasks on her list, including buying more marijuana. Even though she already has a good start on the day's planned drug use, she eats her roommate's pot-laced cupcakes and embarks on a series of misadventures all over Los Angeles.",
+    "vote_average": 6.061,
     "media_type": "movie",
-    "genre": "Drama",
-    "runtime": 110
-  },
-  {
-    "id": 58897,
-    "title": "Dry Summer",
-    "year": "1963",
-    "poster_path": "/uUuxr9C5TAQTfladuNR6F6soACf.jpg",
-    "overview": "A scheming tobacco farmer sets out to ruin his competition by diverting the local water to his own property.",
-    "vote_average": 7.5,
-    "media_type": "movie",
-    "genre": "Drama",
-    "runtime": 90
+    "genre": "Comedy",
+    "runtime": 85
   },
   {
     "id": 1189773,
@@ -134,7 +123,7 @@
     "year": "1994",
     "poster_path": "/fdIet3NSa27gobMbaUml66oCQNT.jpg",
     "overview": "Polish immigrant Karol Karol finds himself out of a marriage, a job and a country when his French wife, Dominique, divorces him after six months due to his impotence. Forced to leave France after losing the business they jointly owned, Karol enlists fellow Polish expatriate Mikołaj to smuggle him back to their homeland.",
-    "vote_average": 7.426,
+    "vote_average": 7.424,
     "media_type": "movie",
     "genre": "Comedy",
     "runtime": 92
@@ -308,7 +297,7 @@
     "year": "1994",
     "poster_path": "/JHmsBiX1tjCKqAul1lzC20WcAW.jpg",
     "overview": "Part-time model Valentine unexpectedly befriends a retired judge after she runs over his dog. At first, the grumpy man shows no concern about the dog, and Valentine decides to keep it. But the two form a bond when she returns to his house and catches him listening to his neighbors’ phone calls.",
-    "vote_average": 7.88,
+    "vote_average": 7.882,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 100
@@ -319,7 +308,7 @@
     "year": "1993",
     "poster_path": "/33wsWxzsNstI8N7dvuwzFmj1qBd.jpg",
     "overview": "The wife of a famous composer survives a car accident that kills her husband and daughter. Now alone, she shakes off her old identity and explores her newfound freedom but finds that she is unbreakably bound to other humans, including her husband’s mistress, whose existence she never suspected.",
-    "vote_average": 7.611,
+    "vote_average": 7.612,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 98
@@ -330,7 +319,7 @@
     "year": "2000",
     "poster_path": "/788yb9ecJ4Yp9QyW1bRrDKAuJTb.jpg",
     "overview": "Hidomi Hibajiri is a young girl who never takes off her headphones. Her whole life consists of going to school, helping out at her mother's cafe, and listening to music. With nothing else to break the crippling monotony, she keeps her headphones on at all times. That is, until she is run over by a mysterious guitar-wielding woman.",
-    "vote_average": 5.4,
+    "vote_average": 5.387,
     "media_type": "movie",
     "genre": "Action",
     "runtime": 132
@@ -352,7 +341,7 @@
     "year": "1965",
     "poster_path": "/1mNJ4PFyECg2j09upmzcspZypFd.jpg",
     "overview": "Though married to the good-natured, beautiful Thérèse, young husband and father François finds himself falling unquestioningly into an affair with an attractive postal worker.",
-    "vote_average": 7.448,
+    "vote_average": 7.449,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 80
@@ -363,7 +352,7 @@
     "year": "2017",
     "poster_path": "/nuyeyn2ZY5UOvklQinHsQnhs1QN.jpg",
     "overview": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
-    "vote_average": 8.3,
+    "vote_average": 8.249,
     "media_type": "tv",
     "genre": "Comedy"
   },
@@ -387,6 +376,39 @@
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 202
+  },
+  {
+    "id": 74879,
+    "title": "Once Upon a Time in Anatolia",
+    "year": "2011",
+    "poster_path": "/o08n2xyXGTkzKy122TTNat57SHb.jpg",
+    "overview": "A group of men set out in search of a dead body in the Anatolian steppes",
+    "vote_average": 7.479,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 163
+  },
+  {
+    "id": 2786,
+    "title": "Pierrot le Fou",
+    "year": "1965",
+    "poster_path": "/i124H6iQB4CawrgFW9aZaZs7OBO.jpg",
+    "overview": "Pierrot escapes his boring society and travels from Paris to the Mediterranean Sea with Marianne, a girl chased by hit-men from Algeria. They lead an unorthodox life, always on the run.",
+    "vote_average": 7.291,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 110
+  },
+  {
+    "id": 58897,
+    "title": "Dry Summer",
+    "year": "1963",
+    "poster_path": "/uUuxr9C5TAQTfladuNR6F6soACf.jpg",
+    "overview": "A scheming tobacco farmer sets out to ruin his competition by diverting the local water to his own property.",
+    "vote_average": 7.5,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 90
   },
   {
     "id": 15080,
