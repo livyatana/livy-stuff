@@ -1,25 +1,69 @@
 [
   {
-    "id": 11481,
-    "title": "Repulsion",
-    "year": "1965",
-    "poster_path": "/dtyCKEPLqv9wxyVazL4b843vtUb.jpg",
-    "overview": "Beautiful young manicurist Carole suffers from androphobia (the pathological fear of interaction with men). When her sister and roommate, Helen, leaves their London flat to go on an Italian holiday with her married boyfriend, Carole withdraws into her apartment. She begins to experience frightful hallucinations, her fear gradually mutating into madness.",
-    "vote_average": 7.349,
+    "id": 871,
+    "title": "Planet of the Apes",
+    "year": "1968",
+    "poster_path": "/2r9iKnlSYEk4daQadsXfcjHfIjQ.jpg",
+    "overview": "Astronaut Taylor crash lands on a distant planet ruled by apes who use a primitive race of humans for experimentation and sport. Soon Taylor finds himself among the hunted, his life in the hands of a benevolent chimpanzee scientist.",
+    "vote_average": 7.658,
     "media_type": "movie",
-    "genre": "Drama",
-    "runtime": 105
+    "genre": "Science Fiction",
+    "runtime": 112
   },
   {
-    "id": 13353,
-    "title": "It's the Great Pumpkin, Charlie Brown",
-    "year": "1966",
-    "poster_path": "/59wp9OWexYsxlSPHYmVLsl5xlFt.jpg",
-    "overview": "Join the Peanuts gang for a timeless adventure as Charlie Brown preps for a party, Snoopy sets his sights on the Red Baron, and Linus patiently awaits a pumpkin patch miracle.",
-    "vote_average": 7.547,
+    "id": 5925,
+    "title": "The Great Escape",
+    "year": "1963",
+    "poster_path": "/gBH4H8UMFxl139HaLz6lRuvsel8.jpg",
+    "overview": "The Nazis, exasperated at the number of escapes from their prison camps by a relatively small number of Allied prisoners, relocate them to a high-security 'escape-proof' camp to sit out the remainder of the war. Undaunted, the prisoners plan one of the most ambitious escape attempts of World War II. Based on a true story.",
+    "vote_average": 7.925,
     "media_type": "movie",
-    "genre": "Animation",
-    "runtime": 25
+    "genre": "Adventure",
+    "runtime": 173
+  },
+  {
+    "id": 9800,
+    "title": "Philadelphia",
+    "year": "1993",
+    "poster_path": "/tFe5Yoo5zT495okA49bq1vPPkiV.jpg",
+    "overview": "Two lawyers join forces to sue a prestigious law firm for AIDS discrimination. As their unlikely friendship develops, their courage overcomes the prejudice and corruption of their powerful adversaries.",
+    "vote_average": 7.701,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 126
+  },
+  {
+    "id": 596,
+    "title": "The Grapes of Wrath",
+    "year": "1940",
+    "poster_path": "/eUcxMVBIA0Jg8l1RGUqycrc3eIQ.jpg",
+    "overview": "Tom Joad returns to his home after a jail sentence to find his family kicked out of their farm due to foreclosure. He catches up with them on his Uncle’s farm, and joins them the next day as they head for California and a new life... Hopefully.",
+    "vote_average": 7.798,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 129
+  },
+  {
+    "id": 1040,
+    "title": "The Leopard",
+    "year": "1963",
+    "poster_path": "/riSUxwoK3xjkOgy6YJSvPhi7cO6.jpg",
+    "overview": "As Garibaldi's troops begin the unification of Italy in the 1860s, an aristocratic Sicilian family grudgingly adapts to the sweeping social changes undermining their way of life.",
+    "vote_average": 7.717,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 186
+  },
+  {
+    "id": 336,
+    "title": "Duck, You Sucker",
+    "year": "1971",
+    "poster_path": "/nWmAtZf83qpOai0fzehf7Hn1S3R.jpg",
+    "overview": "At the beginning of the 1913 Mexican Revolution, greedy bandit Juan Miranda and idealist John H. Mallory, an Irish Republican Army explosives expert on the lam from the British, fall in with a band of revolutionaries plotting to strike a national bank. When it turns out that the government has been using the bank as a hiding place for illegally detained political prisoners -- who are freed by the blast -- Miranda becomes a revolutionary hero against his will.",
+    "vote_average": 7.656,
+    "media_type": "movie",
+    "genre": "Western",
+    "runtime": 157
   },
   {
     "id": 1189773,
@@ -57,7 +101,7 @@
     "year": "1998",
     "poster_path": "/7JYK0FBs2nX6ikqeT6rDzEZRM.jpg",
     "overview": "In a quicksand surrounded town called Makka, rumors spread of a legendary robber named Gasback is after the town. To protect it, Mayor Kepler has hired bounty hunters. These hunters have been following Gasback from town to town in hopes of getting the bounty. Vash the Stampede is in town, along with Meryl and Milly, along with the female bounty hunter Amelia and Nicholas D. Wolfwood.",
-    "vote_average": 7.5,
+    "vote_average": 7.477,
     "media_type": "movie",
     "genre": "Action",
     "runtime": 91
@@ -90,7 +134,7 @@
     "year": "2020",
     "poster_path": "/gKxPyeItCrOscP8On4y5sG3WY9A.jpg",
     "overview": "A fascinating character. Exquisite sets. A wig for every era. The stars, creators and crew reveal how the hit series about a chess prodigy came to life.",
-    "vote_average": 7.848,
+    "vote_average": 7.8,
     "media_type": "movie",
     "genre": "Documentary",
     "runtime": 14
@@ -123,7 +167,7 @@
     "year": "1994",
     "poster_path": "/fdIet3NSa27gobMbaUml66oCQNT.jpg",
     "overview": "Polish immigrant Karol Karol finds himself out of a marriage, a job and a country when his French wife, Dominique, divorces him after six months due to his impotence. Forced to leave France after losing the business they jointly owned, Karol enlists fellow Polish expatriate Mikołaj to smuggle him back to their homeland.",
-    "vote_average": 7.43,
+    "vote_average": 7.429,
     "media_type": "movie",
     "genre": "Comedy",
     "runtime": 92
@@ -156,7 +200,7 @@
     "year": "2010",
     "poster_path": "/3lSRaSjDp2nkXMQkzzjpRi3035O.jpg",
     "overview": "14-year-old Arrietty and the rest of the Clock family live in peaceful anonymity as they make their own home from items \"borrowed\" from the house's human inhabitants. However, life changes for the Clocks when a human boy discovers Arrietty.",
-    "vote_average": 7.687,
+    "vote_average": 7.688,
     "media_type": "movie",
     "genre": "Fantasy",
     "runtime": 95
@@ -210,7 +254,7 @@
     "year": "2006",
     "poster_path": "/euCzA2Exc70MpTDCVYih8tdE7z1.jpg",
     "overview": "When scientists exploring the Amazon River stumble on a “missing link” connecting humans and fish, they plan to capture it for later study. But the Creature has plans of his own, and has set his sights on the lead scientist's beautiful fiancée, Kay.",
-    "vote_average": 6.81,
+    "vote_average": 6.812,
     "media_type": "movie",
     "genre": "Adventure",
     "runtime": 79
@@ -231,7 +275,7 @@
     "year": "1993",
     "poster_path": "/8t9ojZ7fyn5iTqKCVjGvJ6nMacN.jpg",
     "overview": "Based on the true life experiences of poet Jimmy Santiago Baca, the film focuses on half-brothers Paco and Cruz, and their bi-racial cousin Miklo. It opens in 1972, as the three are members of an East L.A. gang known as the \"Vatos Locos\", and the story focuses on how a violent crime and the influence of narcotics alter their lives. Miklo is incarcerated and sent to San Quentin, where he makes a \"home\" for himself. Cruz becomes an exceptional artist, but a heroin addiction overcomes him with tragic results. Paco becomes a cop and an enemy to his \"carnal\", Miklo.",
-    "vote_average": 8.238,
+    "vote_average": 8.239,
     "media_type": "movie",
     "genre": "Crime",
     "runtime": 190
@@ -253,7 +297,7 @@
     "year": "2022",
     "poster_path": "/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg",
     "overview": "World-famous detective Benoit Blanc heads to Greece to peel back the layers of a mystery surrounding a tech billionaire and his eclectic crew of friends.",
-    "vote_average": 7.015,
+    "vote_average": 7.012,
     "media_type": "movie",
     "genre": "Comedy",
     "runtime": 140
@@ -297,7 +341,7 @@
     "year": "1994",
     "poster_path": "/JHmsBiX1tjCKqAul1lzC20WcAW.jpg",
     "overview": "Part-time model Valentine unexpectedly befriends a retired judge after she runs over his dog. At first, the grumpy man shows no concern about the dog, and Valentine decides to keep it. But the two form a bond when she returns to his house and catches him listening to his neighbors’ phone calls.",
-    "vote_average": 7.883,
+    "vote_average": 7.884,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 100
@@ -330,7 +374,7 @@
     "year": "2025",
     "poster_path": "/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg",
     "overview": "When young priest Jud Duplenticy is sent to assist charismatic firebrand Monsignor Jefferson Wicks, it’s clear that all is not well in the pews. After a sudden and seemingly impossible murder rocks the town, the lack of an obvious suspect prompts local police chief Geraldine Scott to join forces with renowned detective Benoit Blanc to unravel a mystery that defies all logic.",
-    "vote_average": 7.212,
+    "vote_average": 7.208,
     "media_type": "movie",
     "genre": "Thriller",
     "runtime": 145
@@ -341,7 +385,7 @@
     "year": "1965",
     "poster_path": "/1mNJ4PFyECg2j09upmzcspZypFd.jpg",
     "overview": "Though married to the good-natured, beautiful Thérèse, young husband and father François finds himself falling unquestioningly into an affair with an attractive postal worker.",
-    "vote_average": 7.4,
+    "vote_average": 7.449,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 80
@@ -352,7 +396,7 @@
     "year": "2017",
     "poster_path": "/nuyeyn2ZY5UOvklQinHsQnhs1QN.jpg",
     "overview": "Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
-    "vote_average": 8.248,
+    "vote_average": 8.245,
     "media_type": "tv",
     "genre": "Comedy"
   },
@@ -362,7 +406,7 @@
     "year": "2017",
     "poster_path": "/yN14QZxPZIlIGKj444FzGhmCiZz.jpg",
     "overview": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
-    "vote_average": 7.619,
+    "vote_average": 7.348,
     "media_type": "tv",
     "genre": "Drama"
   },
@@ -372,10 +416,32 @@
     "year": "1975",
     "poster_path": "/fqfSu8Y1YSVFkoCJyiTXI6woYma.jpg",
     "overview": "A lonely young widow lives with her son following an immutable order: while the boy is in school, she cares for their apartment, does chores, and receives clients in the afternoon.",
-    "vote_average": 7.377,
+    "vote_average": 7.4,
     "media_type": "movie",
     "genre": "Drama",
     "runtime": 202
+  },
+  {
+    "id": 11481,
+    "title": "Repulsion",
+    "year": "1965",
+    "poster_path": "/dtyCKEPLqv9wxyVazL4b843vtUb.jpg",
+    "overview": "Beautiful young manicurist Carole suffers from androphobia (the pathological fear of interaction with men). When her sister and roommate, Helen, leaves their London flat to go on an Italian holiday with her married boyfriend, Carole withdraws into her apartment. She begins to experience frightful hallucinations, her fear gradually mutating into madness.",
+    "vote_average": 7.349,
+    "media_type": "movie",
+    "genre": "Drama",
+    "runtime": 105
+  },
+  {
+    "id": 13353,
+    "title": "It's the Great Pumpkin, Charlie Brown",
+    "year": "1966",
+    "poster_path": "/59wp9OWexYsxlSPHYmVLsl5xlFt.jpg",
+    "overview": "Join the Peanuts gang for a timeless adventure as Charlie Brown preps for a party, Snoopy sets his sights on the Red Baron, and Linus patiently awaits a pumpkin patch miracle.",
+    "vote_average": 7.547,
+    "media_type": "movie",
+    "genre": "Animation",
+    "runtime": 25
   },
   {
     "id": 42148,
@@ -11995,17 +12061,6 @@
     "media_type": "movie",
     "genre": "Fantasy",
     "runtime": 99
-  },
-  {
-    "id": 335,
-    "title": "Once Upon a Time in the West",
-    "year": "1968",
-    "poster_path": "/qbYgqOczabWNn2XKwgMtVrntD6P.jpg",
-    "overview": "As the railroad builders advance unstoppably through the Arizona desert on their way to the sea, Jill arrives in the small town of Flagstone with the intention of starting a new life.",
-    "vote_average": 8.3,
-    "media_type": "movie",
-    "genre": "Drama",
-    "runtime": 166
   },
   {
     "id": 34647,
